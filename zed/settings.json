@@ -1,4 +1,5 @@
 {
+  "diff_view_style": "split",
   "proxy": "",
   "tab_bar": {
     "show_pinned_tabs_in_separate_row": false

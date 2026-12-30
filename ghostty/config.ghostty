@@ -2,13 +2,16 @@
 
 theme = "Aurora"
 # Aurora 主题的默认文字是明黄色, 覆盖一下
-foreground = "#ffd34d"
+# foreground = "#ffd34d"
+# 杏仁奶（Almond Milk）
+foreground = "#E8D5B7"
 
 background-opacity = 0.96
 
 adjust-cell-height = 10%
 
 font-family = "JetBrainsMono Nerd Font Mono"
+font-family = "PingFang SC"
 font-size = 17
 # line-height = 1.1
 # cell-width = 1.0
@@ -31,4 +34,4 @@ shell-integration-features = ssh-terminfo
 # macos-icon = holographic
 # macos-icon = paper
 # macos-icon = retro
-macos-icon = blueprint
+# macos-icon = blueprint
